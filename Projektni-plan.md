@@ -51,6 +51,7 @@ Planirani terminski plan za projekt je prikazan u sljedećem gantogramu:
 - **Aleks Florijan i Karlo Grabant**: OST(original soundtrack)
 - **Filip Podhraški**: Lobby
 - **Mateo Vujica**: Kretanje figura, mehanika i pravila igre i pisanje dokumentacija
+- **Leonardno Crnčec**: Dokumentacija, itch.io stranicu
 
 
 ## 5. Rizici
