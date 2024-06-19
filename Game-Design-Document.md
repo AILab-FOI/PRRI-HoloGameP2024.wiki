@@ -22,7 +22,9 @@ Varaždin, lipanj 2024.
 Ovaj projekt u razvoju realizira modernu interpretaciju jedne klasične društvene igre Čovječe ne ljuti se, ali u steampunk stilu. Igra kombinira klasične elemente igre koji se koriste i kod prave igre i steampunk dizajn figurica i ploče na kojoj se igra. Osim toga, sami projekt je zamišljen da se igra na temelju iluzije zvane Pepper's ghost gdje se pomoću ekrana i prozirne piramide projekcira igra kao hologram u piramidi. Pošto je potrebno najmanje 2, a najviše 4 igrača, svaka strana piramide prikazuje jednu stranu ploče te tako svaki igrač s obzirom gdje stoji vidi drugačiju sliku, odnosno projekciju igre. Igra je namijenjena publici koja voli steampunk žanr te klasične društvene igre.
 
 # 2. Igranje
-Ovaj dio opisuje osnovne mehanike igre koje nose svoje ključne mehanizme da bi učinili igru zanimljivom. Samo igranje se svodi na kontroler koji može biti jedan običan smartphone uređaj. Pomoću njega igrač ima opciju odabira figurice koju želi pomaknuti i samo bacanje kocke. Nakon neke akcije igrača, odvija se akcija sukladna igračevim odabirom.
+Ovaj dio opisuje osnovne mehanike igre koje nose svoje ključne mehanizme da bi učinili igru zanimljivom. Samo igranje se svodi na kontroler koji može biti jedan običan smartphone uređaj. Pomoću njega igrač ima opciju odabira figurice koju želi pomaknuti i samo bacanje kocke. Nakon neke akcije igrača, odvija se akcija sukladna igračevim odabirom. 
+
+Svaki igrač ima četiri figure u svojoj bazi. Igra počinje bacanjem kocke - figura se može izvaditi iz baze samo ako igrač baci 6. Igrači bacaju kocku i pomiču svoje figure za broj polja jednak broju na kocki. Ako figura stane na polje zauzeto protivničkom figurom, protivnička figura se vraća u bazu. Kada figura napravi cijeli krug po ploči, ulazi u kuću odgovarajuće boje. Pobjednik je prvi igrač koji sve svoje figure dovede u kuću.
 
 ## 2.1 Logika igre
 
@@ -59,7 +61,13 @@ Za ovu igru skladana je glazba u steampunk stilu da pobudi igraču ugođaj tokom
 * Kretanje figurice 
 
 # 5. Tehnički opis
+U ovom dijelu opisana je tehnološka strana igre gdje spominjemo i analiziramo stroj igre koji je korišten za razvoj, strojnu opremu i ostale zahtjeve igre.
 
+## 5.1 Stroj igre
+Generalno stroj igre koji koristi ovaj projekt je veliki zaslon (u našem slučaju televizor) i prozirna piramida. Pomoću spomenute opreme kreira se Pepper's ghost iluzija u piramidi na način da se pomoću zaslona iznad piramide projekcira u nju i dobiva doživljaj da je igra zapravo hologram. 
 
+Igra se vrti na računalu koje je spojeno na televizor te se kontrolira pomoću kontrolera na smartphoneu povezanog na hotspot računala.
+
+Za realizaciju igre korišten je open-source UPBGE game engine koji je omogućio razvoj igre Čovječe ne ljuti se. Značajke ovog game enginea i interakcije pružile su mogućnost razvoja ove igre kao i dizajniranje ploče, figurica i ostalog.
 
 
