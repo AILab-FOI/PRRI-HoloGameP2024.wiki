@@ -24,9 +24,19 @@ uređaja
 - **Dokumentacija**: Dokumentacija treba biti detaljna, jasna i korisna za sve koji se bave razvojem, održavanjem ili korištenjem igre.
 
 ## 3. Radni paketi i terminski plan
-
+### Radni paketi
+Radni paketi koje planiramo su:
+- **Izrada dokumentacije**: Dokumentacija će se izrađivati kontinuirano kroz cijelo trajanje projekta.
+- **Izrada dizajna**: Dizajn igre uključuje stvaranje grafičkog i zvučnog stila igre.
+- **Razvoj softvera**: Razvoj osnovnih objekata i sustava igre, programiranje kontrola i povezivanje osnovnih dijelova igre.
+- **Dizajn grafike i animacije**: Stvaranje konačne grafike, animacija i zvučnih efekata za igru.
+- **Testiranje igre**: Provjera funkcionalnosti igre, stabilnosti i korisničkog iskustva kroz kontinuirano testiranje.
+- **Integracija**: Povezivanje svih dijelova igre u jednu cjelinu.
+- **Isporuka**: Konačna isporuka igre
 
 ### Terminski plan
+Planirani terminski plan za projekt je prikazan u sljedećem gantogramu: 
+![output](https://github.com/AILab-FOI/PRRI-HoloGameP2024/assets/94994876/4ee879f5-d68b-4b1f-b944-a8083e631974)
 
 
 ## 4. Odgovornosti
@@ -34,13 +44,14 @@ uređaja
 ### Članovi tima i njihove odgovornosti
 - **Antonio Šalov**: Razvoj kontrolera
 - **Noah Delić**: Izrada ploče i početni dizajn.
-- **Luka Špoljarić**: Kretanje figura, mehanika i pravila igre
+- **Luka Špoljarić**: Kretanje figura, mehanika, pravila igre i pisanje dokumentacija
 - **Filip Levis**: izrada ploče, uređivanje kamera
 - **Dorian Biškup**: Dizajn ploče
 - **Lovro Babić**: Dizajn i izrada kocke
 - **Aleks Florijan i Karlo Grabant**: OST(original soundtrack)
 - **Filip Podhraški**: Lobby
-- **Mateo Vujica**: Kretanje figura, mehanika i pravila igre
+- **Mateo Vujica**: Kretanje figura, mehanika i pravila igre i pisanje dokumentacija
+
 
 ## 5. Rizici
 
