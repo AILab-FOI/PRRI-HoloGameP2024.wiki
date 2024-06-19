@@ -15,7 +15,6 @@
 
 Varaždin, lipanj 2024.
 
-## Sadržaj
 
 # 1. Sažetak
  
